@@ -29,7 +29,8 @@ export async function get_all_requester_schedules_by_fixer_month(fixer_id: strin
                 $gte: start_date,
                 $lte: finish_date
             },
-            cancelled_fixer: { $ne: true }
+            cancelled_fixer: { $ne: true },
+            schedule_state: { $ne: 'cancelled' }
         },
         {
             starting_time: 1,
@@ -60,7 +61,8 @@ export async function get_requester_schedules_by_fixer_month(fixer_id: string, r
                 $gte: start_date,
                 $lte: finish_date
             },
-            cancelled_fixer: { $ne: true }
+            cancelled_fixer: { $ne: true },
+            schedule_state: { $ne: 'cancelled' }
         },
         {
             starting_time: 1,
@@ -92,7 +94,8 @@ export async function get_requester_schedules_by_fixer_day(fixer_id: string, req
                 $gte: start_date,
                 $lte: finish_date
             },
-            cancelled_fixer: { $ne: true }
+            cancelled_fixer: { $ne: true },
+            schedule_state: { $ne: 'cancelled' }
         },
         {
             starting_time: 1,
@@ -131,7 +134,8 @@ export async function get_other_requester_schedules_by_fixer_day(fixer_id: strin
                 $gte: start_date,
                 $lte: finish_date
             },
-            cancelled_fixer: { $ne: true }
+            cancelled_fixer: { $ne: true },
+            schedule_state: { $ne: 'cancelled' }
         },
         {
             starting_time: 1,

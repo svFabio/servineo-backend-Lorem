@@ -63,11 +63,11 @@ const appointment_schema = new mongoose.Schema(
       required: false,
     },
     lat: {
-      type: String,
+      type: mongoose.Schema.Types.Mixed,
       required: false,
     },
     lon: {
-      type: String,
+      type: mongoose.Schema.Types.Mixed,
       required: false,
     },
     cancelled_fixer: {

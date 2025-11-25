@@ -6,7 +6,6 @@ import newoffersRoutes from './api/routes/newOffers.routes';
 import fixerRoutes from './api/routes/fixer.routes';
 import activityRoutes from './api/routes/activities.routes';
 import jobsRoutes from './api/routes/jobs.routes';
-
 import searchRoutes from './api/routes/search.routes';
 const app = express();
 
